@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://veilofages.com/">Website</a> ·
-  <a href="https://discord.gg/uHdaXhVG5t">Discord</a> ·
+  <a href="https://discord.gg/v9rq83brQc">Discord</a> ·
   <a href="https://www.reddit.com/r/veilofages/">Reddit</a> ·
   <a href="https://www.youtube.com/@playveilofages">YouTube</a> ·
   <a href="https://x.com/veilofages">X</a>
@@ -22,4 +22,4 @@ Our first prototype explores that race against sunrise. The wider game asks what
 
 We write the game, our custom engine and the 3D renderer in [Blood](https://blood-lang.org/). In the prototype, we can rewind a hunt one tick at a time, take control again and try a different route home. Blood also powers the interactive chapters on [our website](https://veilofages.com/#game) through WebAssembly.
 
-[Join the conversation on Discord](https://discord.gg/uHdaXhVG5t) or [reach us on X for media inquiries](https://x.com/veilofages).
+[Join the conversation on Discord](https://discord.gg/v9rq83brQc) or [reach us on X for media inquiries](https://x.com/veilofages).
